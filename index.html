@@ -1,0 +1,704 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sahil Kumar â€” Brand Designer, Content Writer & Web Developer</title>
+  <meta name="description" content="Freelance brand designer, content writer, and web developer. I turn ideas into brands, words, and websites that convert." />
+  <meta property="og:title" content="Sahil Kumar â€” Freelancer Portfolio" />
+  <meta property="og:description" content="Brand Design Â· Content Writing Â· Web Development" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ============ LOADING SCREEN ============ -->
+  <div id="loader" class="loader">
+    <div class="loader-content">
+      <div class="loader-logo">SK</div>
+      <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- ============ NAVBAR ============ -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">Sahil<span class="gradient-text">Kumar</span></a>
+      <div class="nav-links" id="navLinks">
+        <a href="#hero" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#portfolio" class="nav-link">Portfolio</a>
+        <a href="#process" class="nav-link">Process</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#testimonials" class="nav-link">Reviews</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============ HERO SECTION ============ -->
+  <section id="hero" class="hero">
+    <canvas id="heroCanvas"></canvas>
+    <div class="hero-social">
+      <a href="https://github.com/sahilkumar061030" target="_blank" aria-label="GitHub">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+      </a>
+      <a href="https://www.linkedin.com/in/sahil-kumar-44245028b" target="_blank" aria-label="LinkedIn">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+      </a>
+    </div>
+    <div class="hero-content">
+      <h1 class="hero-name gradient-text">Sahil Kumar</h1>
+      <div class="hero-typewriter">
+        <span id="typewriter"></span><span class="cursor">|</span>
+      </div>
+      <p class="hero-tagline">Turning ideas into brands, words, and websites that actually convert.</p>
+      <div class="hero-cta">
+        <a href="#portfolio" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Let's Talk</a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT SECTION ============ -->
+  <section id="about" class="section about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-photo reveal-left">
+          <div class="photo-frame">
+            <img src="https://avatars.githubusercontent.com/sahilkumar061030" alt="Sahil Kumar - Freelance Developer & Designer" class="photo-img" onerror="this.style.display='none';this.parentElement.innerHTML='<div class=photo-placeholder>SK</div>'" />
+          </div>
+        </div>
+        <div class="about-text reveal-right">
+          <h2 class="section-title">About Me <span class="title-accent"></span></h2>
+          <p class="about-bio">
+            Hey, I'm Sahil â€” a creative freelancer who blends design, writing, and development into one seamless experience. 
+            I started my journey experimenting with logos and brand identities, then discovered the power of words that convert, 
+            and eventually fell in love with building beautiful, performant websites. What makes me different? I don't just deliver 
+            a logo or a website â€” I deliver a complete brand experience that helps businesses grow.
+          </p>
+          <div class="stats-row">
+            <div class="stat">
+              <span class="stat-number" data-target="50">0</span><span class="stat-plus">+</span>
+              <span class="stat-label">Projects Completed</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-target="30">0</span><span class="stat-plus">+</span>
+              <span class="stat-label">Happy Clients</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-target="3">0</span><span class="stat-plus">+</span>
+              <span class="stat-label">Years Experience</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-target="25">0</span><span class="stat-plus">+</span>
+              <span class="stat-label">5-Star Reviews</span>
+            </div>
+          </div>
+          <a href="#" class="btn btn-primary" style="width:fit-content;margin-top:1.5rem;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="margin-right:8px"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download Resume
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES SECTION ============ -->
+  <section id="services" class="section services">
+    <div class="container">
+      <h2 class="section-title center reveal">What I Do <span class="title-accent"></span></h2>
+      <div class="services-grid">
+        <div class="glass-card service-card reveal">
+          <div class="service-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="url(#grad1)" stroke-width="1.5"><defs><linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#3b82f6"/><stop offset="100%" style="stop-color:#ec4899"/></linearGradient></defs><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/><circle cx="7.5" cy="10" r="1.5" fill="url(#grad1)"/><circle cx="10.5" cy="6.5" r="1.5" fill="url(#grad1)"/><circle cx="14.5" cy="6.5" r="1.5" fill="url(#grad1)"/><circle cx="17" cy="10" r="1.5" fill="url(#grad1)"/></svg>
+          </div>
+          <h3>Logo & Brand Design</h3>
+          <p>Custom logo design, full brand identity systems, brand guidelines, social media kits, and print-ready assets. I create visual identities that make your brand unforgettable.</p>
+          <a href="#contact" class="service-link">Start a Project →</a>
+        </div>
+        <div class="glass-card service-card reveal" style="animation-delay:0.15s">
+          <div class="service-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="url(#grad1)" stroke-width="1.5"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>
+          </div>
+          <h3>Content & Script Writing</h3>
+          <p>SEO blog posts, YouTube scripts, ad copy, LinkedIn content strategy, website copy, and email sequences. Words that engage, rank, and convert your audience.</p>
+          <a href="#contact" class="service-link">Start a Project →</a>
+        </div>
+        <div class="glass-card service-card reveal" style="animation-delay:0.3s">
+          <div class="service-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="url(#grad1)" stroke-width="1.5"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/><line x1="14" y1="4" x2="10" y2="20"/></svg>
+          </div>
+          <h3>Web Development & Design</h3>
+          <p>Responsive websites, landing pages, web apps, React builds, UI/UX design, and performance optimization. Clean code, stunning design, fast load times.</p>
+          <a href="#contact" class="service-link">Start a Project →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PORTFOLIO SECTION ============ -->
+  <section id="portfolio" class="section portfolio">
+    <div class="container">
+      <h2 class="section-title center reveal">My Work <span class="title-accent"></span></h2>
+      <div class="portfolio-tabs reveal">
+        <button class="tab-btn active" data-filter="all">All</button>
+        <button class="tab-btn" data-filter="logos">Logos & Branding</button>
+        <button class="tab-btn" data-filter="writing">Writing Samples</button>
+        <button class="tab-btn" data-filter="websites">Websites</button>
+        <button class="tab-btn" data-filter="github">GitHub Projects</button>
+        <div class="tab-indicator"></div>
+      </div>
+      <div class="portfolio-grid" id="portfolioGrid">
+
+        <!-- ===== WEBSITES ===== -->
+        <div class="portfolio-card pro-card reveal" data-category="websites" data-live="https://realtime-collaboration-board-frontend.onrender.com/" data-github="https://github.com/sahilkumar061030/Realtime-collaboration-Board" onclick="openModal(this)">
+          <div class="pro-card-thumb">
+            <img src="https://image.thum.io/get/width/600/crop/400/https://realtime-collaboration-board-frontend.onrender.com/" alt="Realtime Collaboration Board" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+            <div class="pro-card-fallback" style="display:none">ðŸ¤</div>
+          </div>
+          <div class="pro-card-body">
+            <span class="pro-card-tag">Full-Stack Web App</span>
+            <h4 class="pro-card-title">Realtime Collaboration Board</h4>
+            <p class="pro-card-desc">Live collaborative whiteboard with WebSocket-powered real-time sync and multi-user support.</p>
+            <div class="pro-card-tech"><span>React</span><span>Node.js</span><span>WebSocket</span></div>
+            <div class="pro-card-links">
+              <a href="https://realtime-collaboration-board-frontend.onrender.com/" target="_blank" class="pro-link live" onclick="event.stopPropagation()">ðŸŒ Live Demo</a>
+              <a href="https://github.com/sahilkumar061030/Realtime-collaboration-Board" target="_blank" class="pro-link code" onclick="event.stopPropagation()">ðŸ’» Code</a>
+            </div>
+          </div>
+          <div class="card-info-hidden" data-title="Realtime Collaboration Board" data-problem="Teams needed a real-time collaborative workspace to brainstorm visually." data-solution="Built a full-stack board with WebSocket live updates, drawing tools, and multi-user support." data-result="Seamless collaboration with zero lag. Open-source on GitHub."></div>
+        </div>
+
+        <div class="portfolio-card pro-card reveal" data-category="websites" data-live="https://edustack12-g1xf.vercel.app/" data-github="https://github.com/sahilkumar061030/Edustack" onclick="openModal(this)">
+          <div class="pro-card-thumb">
+            <img src="https://image.thum.io/get/width/600/crop/400/https://edustack12-g1xf.vercel.app/" alt="EduStack" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+            <div class="pro-card-fallback" style="display:none">ðŸ“š</div>
+          </div>
+          <div class="pro-card-body">
+            <span class="pro-card-tag">Education Platform</span>
+            <h4 class="pro-card-title">EduStack</h4>
+            <p class="pro-card-desc">Modern full-stack education platform with course management and responsive design.</p>
+            <div class="pro-card-tech"><span>React</span><span>Node.js</span><span>MongoDB</span></div>
+            <div class="pro-card-links">
+              <a href="https://edustack12-g1xf.vercel.app/" target="_blank" class="pro-link live" onclick="event.stopPropagation()">ðŸŒ Live Demo</a>
+              <a href="https://github.com/sahilkumar061030/Edustack" target="_blank" class="pro-link code" onclick="event.stopPropagation()">ðŸ’» Code</a>
+            </div>
+          </div>
+          <div class="card-info-hidden" data-title="EduStack" data-problem="Students needed a modern platform to access learning resources." data-solution="Built EduStack with clean UI, course management, deployed on Vercel." data-result="Live and serving users. Fully responsive across all devices."></div>
+        </div>
+
+        <div class="portfolio-card pro-card reveal" data-category="websites" data-live="https://veda-ai-frontend-kappa.vercel.app/" data-github="https://github.com/sahilkumar061030/veda_ai" onclick="openModal(this)">
+          <div class="pro-card-thumb">
+            <img src="https://image.thum.io/get/width/600/crop/400/https://veda-ai-frontend-kappa.vercel.app/" alt="Veda AI" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+            <div class="pro-card-fallback" style="display:none">ðŸ¤–</div>
+          </div>
+          <div class="pro-card-body">
+            <span class="pro-card-tag">AI Application</span>
+            <h4 class="pro-card-title">Veda AI</h4>
+            <p class="pro-card-desc">AI-powered assistant with modern chat interface, fast responses, and intuitive UX.</p>
+            <div class="pro-card-tech"><span>React</span><span>AI/ML</span><span>API</span></div>
+            <div class="pro-card-links">
+              <a href="https://veda-ai-frontend-kappa.vercel.app/" target="_blank" class="pro-link live" onclick="event.stopPropagation()">ðŸŒ Live Demo</a>
+              <a href="https://github.com/sahilkumar061030/veda_ai" target="_blank" class="pro-link code" onclick="event.stopPropagation()">ðŸ’» Code</a>
+            </div>
+          </div>
+          <div class="card-info-hidden" data-title="Veda AI" data-problem="Users needed an accessible AI assistant." data-solution="Built Veda AI with modern chat interface and fast API integration." data-result="Smooth AI interactions. Live and publicly accessible."></div>
+        </div>
+
+        <!-- ===== GITHUB ===== -->
+        <div class="portfolio-card pro-card reveal" data-category="github" data-github="https://github.com/sahilkumar061030/Realtime-collaboration-Board" data-live="https://realtime-collaboration-board-frontend.onrender.com/" onclick="openModal(this)">
+          <div class="pro-card-thumb">
+            <img src="https://opengraph.githubassets.com/1/sahilkumar061030/Realtime-collaboration-Board" alt="Collaboration Board" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+            <div class="pro-card-fallback" style="display:none">ðŸ¤</div>
+          </div>
+          <div class="pro-card-body">
+            <span class="pro-card-tag github-tag">Open Source</span>
+            <h4 class="pro-card-title">Realtime Collaboration Board</h4>
+            <p class="pro-card-desc">WebSocket-powered collaborative whiteboard with real-time drawing.</p>
+            <div class="pro-card-tech"><span>React</span><span>Node.js</span><span>Socket.io</span></div>
+            <div class="pro-card-links">
+              <a href="https://github.com/sahilkumar061030/Realtime-collaboration-Board" target="_blank" class="pro-link code" onclick="event.stopPropagation()">ðŸ’» View Code</a>
+              <a href="https://realtime-collaboration-board-frontend.onrender.com/" target="_blank" class="pro-link live" onclick="event.stopPropagation()">ðŸŒ Live</a>
+            </div>
+          </div>
+          <div class="card-info-hidden" data-title="Realtime Collaboration Board" data-problem="Teams need real-time visual collaboration." data-solution="Built with WebSocket sync, drawing canvas, and multi-user support." data-result="Fully functional. Clean codebase. Open-source."></div>
+        </div>
+
+        <div class="portfolio-card pro-card reveal" data-category="github" data-github="https://github.com/sahilkumar061030/Edustack" data-live="https://edustack12-g1xf.vercel.app/" onclick="openModal(this)">
+          <div class="pro-card-thumb">
+            <img src="https://opengraph.githubassets.com/1/sahilkumar061030/Edustack" alt="EduStack" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+            <div class="pro-card-fallback" style="display:none">ðŸ“š</div>
+          </div>
+          <div class="pro-card-body">
+            <span class="pro-card-tag github-tag">Open Source</span>
+            <h4 class="pro-card-title">EduStack</h4>
+            <p class="pro-card-desc">Full-stack education platform with course management.</p>
+            <div class="pro-card-tech"><span>React</span><span>Node.js</span><span>MongoDB</span></div>
+            <div class="pro-card-links">
+              <a href="https://github.com/sahilkumar061030/Edustack" target="_blank" class="pro-link code" onclick="event.stopPropagation()">ðŸ’» View Code</a>
+              <a href="https://edustack12-g1xf.vercel.app/" target="_blank" class="pro-link live" onclick="event.stopPropagation()">ðŸŒ Live</a>
+            </div>
+          </div>
+          <div class="card-info-hidden" data-title="EduStack" data-problem="Education platforms are cluttered." data-solution="Built a clean education platform with responsive design." data-result="Live on Vercel. Fully open-source."></div>
+        </div>
+
+        <div class="portfolio-card pro-card reveal" data-category="github" data-github="https://github.com/sahilkumar061030/veda_ai" data-live="https://veda-ai-frontend-kappa.vercel.app/" onclick="openModal(this)">
+          <div class="pro-card-thumb">
+            <img src="https://opengraph.githubassets.com/1/sahilkumar061030/veda_ai" alt="Veda AI" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+            <div class="pro-card-fallback" style="display:none">ðŸ¤–</div>
+          </div>
+          <div class="pro-card-body">
+            <span class="pro-card-tag github-tag">Open Source</span>
+            <h4 class="pro-card-title">Veda AI</h4>
+            <p class="pro-card-desc">AI-powered assistant web app with modern chat UI.</p>
+            <div class="pro-card-tech"><span>React</span><span>AI/ML</span><span>API</span></div>
+            <div class="pro-card-links">
+              <a href="https://github.com/sahilkumar061030/veda_ai" target="_blank" class="pro-link code" onclick="event.stopPropagation()">ðŸ’» View Code</a>
+              <a href="https://veda-ai-frontend-kappa.vercel.app/" target="_blank" class="pro-link live" onclick="event.stopPropagation()">ðŸŒ Live</a>
+            </div>
+          </div>
+          <div class="card-info-hidden" data-title="Veda AI" data-problem="Users need an accessible AI assistant." data-solution="Created Veda AI with modern chat interface." data-result="Live AI assistant. Fully open-source."></div>
+        </div>
+
+        <div class="portfolio-card pro-card reveal" data-category="github" data-github="https://github.com/sahilkumar061030" onclick="openModal(this)">
+          <div class="pro-card-thumb" style="background:linear-gradient(135deg,#0d1117,#238636)">
+            <div class="pro-card-fallback" style="display:flex">ðŸ“Š</div>
+          </div>
+          <div class="pro-card-body">
+            <span class="pro-card-tag github-tag">Open Source</span>
+            <h4 class="pro-card-title">Excel Habit Tracker</h4>
+            <p class="pro-card-desc">Interactive habit tracking app with Excel-style grid, local storage, and streak tracking.</p>
+            <div class="pro-card-tech"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            <div class="pro-card-links">
+              <a href="https://github.com/sahilkumar061030" target="_blank" class="pro-link code" onclick="event.stopPropagation()">ðŸ’» View Code</a>
+            </div>
+          </div>
+          <div class="card-info-hidden" data-title="Excel Habit Tracker" data-problem="People need a simple habit tracker without subscriptions." data-solution="Built a clean HTML/CSS/JS habit tracker with Excel-style grid and local storage." data-result="Open-source. Great for learning vanilla JS."></div>
+        </div>
+
+        <!-- ===== LOGOS ===== -->
+        <div class="portfolio-card pro-card reveal" data-category="logos" onclick="openModal(this)">
+          <div class="pro-card-thumb logo-thumb" style="background:linear-gradient(135deg,#1a1a2e,#3b82f6)">
+            <div class="logo-display">N</div>
+          </div>
+          <div class="pro-card-body">
+            <span class="pro-card-tag">Brand Identity</span>
+            <h4 class="pro-card-title">NovaBrand Identity</h4>
+            <p class="pro-card-desc">Complete brand identity â€” logo, color palette, typography, and social media templates.</p>
+            <div class="pro-card-tech"><span>Figma</span><span>Illustrator</span><span>Brand Guide</span></div>
+          </div>
+          <div class="card-info-hidden" data-title="NovaBrand Identity" data-problem="A tech startup needed a modern brand identity." data-solution="Designed a minimalist logo system with color palette and typography guidelines." data-result="40% increase in brand recognition within 3 months."></div>
+        </div>
+
+        <div class="portfolio-card pro-card reveal" data-category="logos" onclick="openModal(this)">
+          <div class="pro-card-thumb logo-thumb" style="background:linear-gradient(135deg,#0f3460,#ec4899)">
+            <div class="logo-display">F</div>
+          </div>
+          <div class="pro-card-body">
+            <span class="pro-card-tag">Brand Identity</span>
+            <h4 class="pro-card-title">FreshBite Restaurant</h4>
+            <p class="pro-card-desc">Playful logo & packaging â€” menu design, packaging mockups, and brand collateral.</p>
+            <div class="pro-card-tech"><span>Illustrator</span><span>Photoshop</span><span>Packaging</span></div>
+          </div>
+          <div class="card-info-hidden" data-title="FreshBite Restaurant" data-problem="A restaurant chain needed fresh, appetizing branding." data-solution="Created a vibrant logo with illustrations, menu design, and mockups." data-result="Launched across 3 locations with consistent branding."></div>
+        </div>
+
+        <div class="portfolio-card pro-card reveal" data-category="logos" onclick="openModal(this)">
+          <div class="pro-card-thumb logo-thumb" style="background:linear-gradient(135deg,#2d1b69,#10b981)">
+            <div class="logo-display">E</div>
+          </div>
+          <div class="pro-card-body">
+            <span class="pro-card-tag">Brand Identity</span>
+            <h4 class="pro-card-title">EcoVibe Lifestyle</h4>
+            <p class="pro-card-desc">Sustainable brand identity â€” earthy logo, brand guidelines, and social media kit.</p>
+            <div class="pro-card-tech"><span>Figma</span><span>Canva</span><span>Social Kit</span></div>
+          </div>
+          <div class="card-info-hidden" data-title="EcoVibe Lifestyle" data-problem="An eco brand needed a visual identity for sustainability." data-solution="Developed modern logo, brand guidelines, and social media kit." data-result="10K+ social followers in the first month."></div>
+        </div>
+
+        <!-- ===== WRITING ===== -->
+        <div class="portfolio-card pro-card reveal" data-category="writing" onclick="openModal(this)">
+          <div class="pro-card-thumb logo-thumb" style="background:linear-gradient(135deg,#1a1a2e,#e94560)">
+            <div class="logo-display" style="font-size:2.5rem">ðŸ“</div>
+          </div>
+          <div class="pro-card-body">
+            <span class="pro-card-tag">Content Strategy</span>
+            <h4 class="pro-card-title">10 LinkedIn Growth Prompts</h4>
+            <p class="pro-card-desc">10 proven prompt frameworks for viral-worthy LinkedIn posts.</p>
+            <div class="pro-card-tech"><span>LinkedIn</span><span>SEO</span><span>Copywriting</span></div>
+          </div>
+          <div class="card-info-hidden" data-title="10 LinkedIn Growth Prompts" data-problem="Professionals struggle with LinkedIn engagement." data-solution="Crafted 10 proven prompt frameworks." data-result="Shared by 500+ professionals. Posts hit 50K+ impressions."></div>
+        </div>
+
+        <div class="portfolio-card pro-card reveal" data-category="writing" onclick="openModal(this)">
+          <div class="pro-card-thumb logo-thumb" style="background:linear-gradient(135deg,#0f3460,#e94560)">
+            <div class="logo-display" style="font-size:2.5rem">ðŸŽ¬</div>
+          </div>
+          <div class="pro-card-body">
+            <span class="pro-card-tag">Script Writing</span>
+            <h4 class="pro-card-title">YouTube Script Series</h4>
+            <p class="pro-card-desc">12 high-retention scripts with hooks, storytelling arcs, and CTAs.</p>
+            <div class="pro-card-tech"><span>YouTube</span><span>Scripting</span><span>Hooks</span></div>
+          </div>
+          <div class="card-info-hidden" data-title="YouTube Script Series" data-problem="A tech channel was losing viewers in first 30 seconds." data-solution="Wrote 12 scripts with attention-grabbing hooks and CTAs." data-result="Watch time +65%. Channel grew from 5K to 20K subs."></div>
+        </div>
+
+        <div class="portfolio-card pro-card reveal" data-category="writing" onclick="openModal(this)">
+          <div class="pro-card-thumb logo-thumb" style="background:linear-gradient(135deg,#533483,#e94560)">
+            <div class="logo-display" style="font-size:2.5rem">ðŸ“°</div>
+          </div>
+          <div class="pro-card-body">
+            <span class="pro-card-tag">SEO Strategy</span>
+            <h4 class="pro-card-title">SEO Blog Strategy</h4>
+            <p class="pro-card-desc">6-month blog calendar with keyword research and 20 optimized articles.</p>
+            <div class="pro-card-tech"><span>SEO</span><span>Content</span><span>Analytics</span></div>
+          </div>
+          <div class="card-info-hidden" data-title="SEO Blog Strategy" data-problem="A SaaS startup had zero organic traffic." data-solution="Developed a 6-month SEO blog calendar with 20 articles." data-result="0 to 15K monthly visitors. 3 articles on Google page 1."></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECT MODAL ============ -->
+  <div class="modal-overlay" id="projectModal">
+    <div class="modal-content glass-card">
+      <button class="modal-close" onclick="closeModal()">&times;</button>
+      <h3 id="modalTitle" class="gradient-text"></h3>
+      <div class="modal-body">
+        <div class="case-study-step">
+          <div class="step-label">🔍 Problem</div>
+          <p id="modalProblem"></p>
+        </div>
+        <div class="case-study-step">
+          <div class="step-label">💡 Solution</div>
+          <p id="modalSolution"></p>
+        </div>
+        <div class="case-study-step">
+          <div class="step-label">🚀 Result</div>
+          <p id="modalResult"></p>
+        </div>
+      </div>
+      <div class="modal-links" id="modalLinks"></div>
+    </div>
+  </div>
+
+  <!-- ============ PROCESS SECTION ============ -->
+  <section id="process" class="section process">
+    <div class="container">
+      <h2 class="section-title center reveal">How I Work <span class="title-accent"></span></h2>
+      <div class="timeline reveal">
+        <div class="timeline-step" data-step="1">
+          <div class="step-icon">ðŸ”</div>
+          <div class="step-line"></div>
+          <h4>Discovery</h4>
+          <p>We hop on a call to understand your goals, audience, and vision. No jargon, just real conversation.</p>
+        </div>
+        <div class="timeline-step" data-step="2">
+          <div class="step-icon">ðŸ’¡</div>
+          <div class="step-line"></div>
+          <h4>Concept & Strategy</h4>
+          <p>I research, brainstorm, and create initial concepts. You get 2-3 directions to choose from.</p>
+        </div>
+        <div class="timeline-step" data-step="3">
+          <div class="step-icon">ðŸ”„</div>
+          <div class="step-line"></div>
+          <h4>Revisions & Refinement</h4>
+          <p>Your feedback shapes the final product. Up to 3 revision rounds included in every project.</p>
+        </div>
+        <div class="timeline-step" data-step="4">
+          <div class="step-icon">ðŸš€</div>
+          <div class="step-line"></div>
+          <h4>Delivery & Launch</h4>
+          <p>Final files delivered in all formats. For websites, I handle deployment and handoff.</p>
+        </div>
+      </div>
+      <p class="process-note reveal">Average project turnaround: <strong>5-10 business days</strong></p>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS SECTION ============ -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <h2 class="section-title center reveal">Skills & Tools <span class="title-accent"></span></h2>
+      <div class="skills-categories">
+        <div class="skill-category reveal">
+          <h4 class="skill-cat-title">ðŸŽ¨ Design</h4>
+          <div class="skill-pills">
+            <span class="skill-pill">Figma</span>
+            <span class="skill-pill">Adobe Illustrator</span>
+            <span class="skill-pill">Photoshop</span>
+            <span class="skill-pill">Canva</span>
+            <span class="skill-pill">After Effects</span>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <h4 class="skill-cat-title">ðŸ’» Development</h4>
+          <div class="skill-pills">
+            <span class="skill-pill">HTML</span>
+            <span class="skill-pill">CSS</span>
+            <span class="skill-pill">JavaScript</span>
+            <span class="skill-pill">React</span>
+            <span class="skill-pill">TypeScript</span>
+            <span class="skill-pill">Next.js</span>
+            <span class="skill-pill">Node.js</span>
+            <span class="skill-pill">WordPress</span>
+            <span class="skill-pill">Tailwind CSS</span>
+            <span class="skill-pill">Git / GitHub</span>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <h4 class="skill-cat-title">âœï¸ Writing</h4>
+          <div class="skill-pills">
+            <span class="skill-pill">SEO Content</span>
+            <span class="skill-pill">YouTube Scripts</span>
+            <span class="skill-pill">Ad Copy</span>
+            <span class="skill-pill">LinkedIn Strategy</span>
+            <span class="skill-pill">Email Marketing</span>
+            <span class="skill-pill">Blog Articles</span>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <h4 class="skill-cat-title">ðŸ› ï¸ Other Tools</h4>
+          <div class="skill-pills">
+            <span class="skill-pill">VS Code</span>
+            <span class="skill-pill">ChatGPT / AI Tools</span>
+            <span class="skill-pill">Google Analytics</span>
+            <span class="skill-pill">Notion</span>
+            <span class="skill-pill">Slack</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS SECTION ============ -->
+  <section id="testimonials" class="section testimonials">
+    <div class="container">
+      <h2 class="section-title center reveal">What Clients Say <span class="title-accent"></span></h2>
+      <div class="testimonial-carousel reveal">
+        <div class="testimonial-track" id="testimonialTrack">
+          <div class="testimonial-card glass-card">
+            <div class="quote-icon">"</div>
+            <p class="testimonial-text">Working with Sahil was a game-changer for our brand. The logo and website exceeded our expectations. He understood our vision perfectly and delivered beyond what we imagined.</p>
+            <div class="testimonial-stars">â˜…â˜…â˜…â˜…â˜…</div>
+            <div class="testimonial-author">
+              <div class="author-avatar">AK</div>
+              <div>
+                <strong>Amit Kumar</strong>
+                <span>CEO, NovaTech Solutions</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card glass-card">
+            <div class="quote-icon">"</div>
+            <p class="testimonial-text">Sahil's content strategy doubled our LinkedIn engagement in just one month. His writing is sharp, strategic, and always on-brand. Highly recommend for anyone needing quality content.</p>
+            <div class="testimonial-stars">â˜…â˜…â˜…â˜…â˜…</div>
+            <div class="testimonial-author">
+              <div class="author-avatar">PS</div>
+              <div>
+                <strong>Priya Sharma</strong>
+                <span>Marketing Head, GrowthBox</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card glass-card">
+            <div class="quote-icon">"</div>
+            <p class="testimonial-text">The website Sahil built for us loads incredibly fast and looks stunning on every device. Our conversion rate improved by 35% after the redesign. Best investment we made this year.</p>
+            <div class="testimonial-stars">â˜…â˜…â˜…â˜…â˜…</div>
+            <div class="testimonial-author">
+              <div class="author-avatar">RV</div>
+              <div>
+                <strong>Rahul Verma</strong>
+                <span>Founder, FreshBite Foods</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-dots">
+          <button class="dot active" data-slide="0" aria-label="Slide 1"></button>
+          <button class="dot" data-slide="1" aria-label="Slide 2"></button>
+          <button class="dot" data-slide="2" aria-label="Slide 3"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ SECTION ============ -->
+  <section id="faq" class="section faq">
+    <div class="container">
+      <h2 class="section-title center reveal">Frequently Asked Questions <span class="title-accent"></span></h2>
+      <div class="faq-list reveal">
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>What is your typical turnaround time?</span>
+            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Most projects are completed within 5-10 business days, depending on complexity. Logo designs typically take 3-5 days, content writing 2-4 days, and websites 7-14 days. Rush delivery is available for an additional fee.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>How many revisions do I get?</span>
+            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Every project includes up to 3 rounds of revisions at no extra cost. I want you to be 100% happy with the result. Additional revision rounds can be added if needed.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>What are your payment terms?</span>
+            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>I typically work with 50% upfront and 50% upon completion. For larger projects, we can set up milestone-based payments. I accept bank transfers, UPI, PayPal, and payments through freelance platforms.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Do you offer ongoing support after delivery?</span>
+            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Yes! I provide 30 days of free support after project delivery for any bugs or minor adjustments. For ongoing maintenance, I offer monthly retainer packages at discounted rates.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Can you work with my existing brand guidelines?</span>
+            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Absolutely. I can work within your existing brand guidelines to ensure consistency. Just share your brand kit, style guide, or any assets and I'll follow them precisely.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>What platforms do you build websites on?</span>
+            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>I build with React, Next.js, vanilla HTML/CSS/JavaScript, WordPress, and more â€” depending on what suits your project best. I'll recommend the right stack based on your goals, budget, and future scalability needs.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT SECTION ============ -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <h2 class="section-title center reveal">Let's Work Together <span class="title-accent"></span></h2>
+      <div class="contact-grid">
+        <form class="contact-form glass-card reveal-left" id="contactForm" action="https://formsubmit.co/sahilkumarverma23@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="New Portfolio Contact!">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_template" value="box">
+          <input type="text" name="_honey" style="display:none">
+          <div class="form-group">
+            <input type="text" name="name" id="contactName" placeholder="Your Name" required />
+          </div>
+          <div class="form-group">
+            <input type="email" name="email" id="contactEmail" placeholder="Your Email" required />
+          </div>
+          <div class="form-group">
+            <select name="service" id="contactSubject" required>
+              <option value="" disabled selected>Select a Service</option>
+              <option value="Logo & Branding">Logo &amp; Branding</option>
+              <option value="Content Writing">Content Writing</option>
+              <option value="Web Development">Web Development</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <textarea name="message" id="contactMessage" placeholder="Tell me about your project..." rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%">
+            Send Message
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="margin-left:8px"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          </button>
+        </form>
+        <div class="contact-info reveal-right">
+          <div class="glass-card contact-card">
+            <div class="contact-icon">ðŸ“§</div>
+            <h4>Email</h4>
+            <p><a href="mailto:sahilkumarverma23@gmail.com" style="color:var(--text-muted);transition:var(--transition)">sahilkumarverma23@gmail.com</a></p>
+          </div>
+          <div class="glass-card contact-card">
+            <div class="contact-icon">ðŸ“</div>
+            <h4>Location</h4>
+            <p>India</p>
+          </div>
+          <div class="glass-card contact-card">
+            <div class="contact-icon">ðŸŸ¢</div>
+            <h4>Availability</h4>
+            <p>Remote & Local Projects</p>
+          </div>
+          <div class="contact-socials">
+            <a href="https://www.linkedin.com/in/sahil-kumar-44245028b" target="_blank" class="social-btn">LinkedIn</a>
+            <a href="https://github.com/sahilkumar061030" target="_blank" class="social-btn">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TOAST ============ -->
+  <div class="toast" id="toast">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+    <span>Message sent successfully!</span>
+  </div>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer-gradient-line"></div>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#hero" class="nav-logo">Sahil<span class="gradient-text">Kumar</span></a>
+          <p>Turning ideas into brands, words, and websites that convert.</p>
+          <p class="copyright">Â© 2026 Sahil Kumar. All rights reserved.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <a href="#hero">Home</a>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#portfolio">Portfolio</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-social">
+          <h4>Connect</h4>
+          <div class="footer-social-icons">
+            <a href="https://github.com/sahilkumar061030" target="_blank" aria-label="GitHub">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/sahil-kumar-44245028b" target="_blank" aria-label="LinkedIn">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+    </button>
+  </footer>
+
+  <!-- Three.js from CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
